@@ -35,4 +35,4 @@ This software is provided **"as is"**, without warranties of any kind, express o
 **By using this tool, you acknowledge that you are solely responsible for your actions and for any consequences arising from its use.**
 
 ## Author
-*@j0bes* - MonitoriaL - 2026
+*@bzae* - MonitoriaL - 2026
